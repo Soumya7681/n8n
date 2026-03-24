@@ -1,0 +1,47 @@
+# .gitignore for n8n-stack
+# Keep the sample env file in the repo, but ignore actual envs
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build / output
+dist/
+build/
+coverage/
+.cache/
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.env
+
+# Logs
+*.log
+logs/
+
+# Python virtualenvs
+.venv/
+venv/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Misc
+.env.local
+.env.test
